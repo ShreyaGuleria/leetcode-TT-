@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0014-longest-common-prefix) |
+| [0041-first-missing-positive](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0066-plus-one) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0242-valid-anagram) |
