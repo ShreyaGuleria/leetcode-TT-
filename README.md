@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/1046-last-stone-weight) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Binary Search
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0442-find-all-duplicates-in-an-array) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [3941-password-strength](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/3941-password-strength) |
 ## Matrix
 |  |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0258-add-digits) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Dynamic Programming
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0258-add-digits) |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 ## Trie
 |  |
 | ------- |
@@ -230,4 +234,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/0003-longest-substring-without-repeating-characters) |
+## Prime Factorization
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Primality Test
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Sieve Theory
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2521-distinct-prime-factors-of-product-of-array](https://github.com/ShreyaGuleria/leetcode-TT-/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 <!---LeetCode Topics End-->
